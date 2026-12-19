@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff5f6">
+<title>A Little Message for You</title>
+<style>
+:root{--bg:#fff5f6;--ink:#49343b;--accent:#c76d83;--soft:#f6dfe5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.7}
+body.locked{overflow:hidden}
+.hero{min-height:72vh;display:grid;place-items:center;text-align:center;padding:5rem 1.5rem 3rem;background:radial-gradient(circle at 50% 20%,#fff 0,#fff5f6 58%,#f8e5e9 100%)}
+.hero-inner{max-width:720px}
+.eyebrow{font:600 .75rem/1.4 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(2.7rem,8vw,5.6rem);line-height:1.06;font-weight:400;margin:.7rem 0 1rem}
+.hero p{font-size:1.15rem;opacity:.8}
+.scroll-hint{margin-top:3rem;font: .8rem system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+section.story{max-width:900px;margin:auto;padding:2rem 1.25rem 7rem}
+.chapter{min-height:65vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:4.5rem 1rem;gap:1.5rem}
+.message{max-width:690px;font-size:clamp(1.35rem,3.5vw,2.15rem);line-height:1.55}
+.message small{display:block;margin-bottom:1rem;font:600 .7rem system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.photo{width:min(100%,560px);aspect-ratio:4/5;object-fit:cover;border-radius:18px;box-shadow:0 18px 55px #75465420;background:var(--soft)}
+.photo-note{font: .8rem system-ui,sans-serif;color:#8d6a74}
+.reveal{opacity:0;transform:translateY(42px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.final{min-height:60vh;text-align:center;display:grid;place-items:center;padding:5rem 1.5rem;background:#f8e5e9}
+.final p{font-size:clamp(1.7rem,4vw,3rem);max-width:700px}
+footer{text-align:center;padding:2rem;font: .75rem system-ui,sans-serif;color:#987b83}
+.music-pill{position:fixed;right:14px;bottom:14px;z-index:5;border:1px solid #e8cbd3;background:#fffafbdc;backdrop-filter:blur(10px);border-radius:30px;padding:.65rem .9rem;color:var(--ink);font: .8rem system-ui,sans-serif;box-shadow:0 5px 20px #49343b18}
+.modal{position:fixed;inset:0;z-index:20;background:#291c22c9;display:grid;place-items:center;padding:1.2rem}
+.modal-card{width:min(100%,420px);background:#fff9fa;border-radius:24px;padding:2.4rem 1.5rem;text-align:center;box-shadow:0 25px 80px #0004}
+.modal-card h2{font-size:2rem;font-weight:400;margin:.25rem 0 .5rem}
+.modal-card p{margin:.2rem 0 1.5rem;color:#80656d}
+.actions{display:flex;gap:.8rem;justify-content:center}
+.actions button{border:0;border-radius:30px;padding:.85rem 1.7rem;font:600 .95rem system-ui,sans-serif;cursor:pointer}
+#yes{background:var(--accent);color:white}
+#no{background:#f0e5e8;color:#624b53}
+#yt-player{position:fixed;width:1px;height:1px;left:-10px;top:-10px;opacity:.01;pointer-events:none}
+@media(min-width:760px){section.story{padding-left:2rem;padding-right:2rem}.chapter{min-height:78vh}.photo{aspect-ratio:5/4}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body class="locked">
+<!-- Replace the YouTube video ID in CONFIG below. -->
+<div id="yt-player" aria-hidden="true"></div>
+
+<div class="modal" id="welcome">
+  <div class="modal-card">
+    <div class="eyebrow">A little question first</div>
+    <h2>Are you Shy Martinez?</h2>
+    <p>Just making sure this message reaches the right person. ♡</p>
+    <div class="actions">
+      <button id="yes">Yes ♡</button>
+      <button id="no">No</button>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="hero-inner reveal">
+    
+    <h1>Hey, Shy.</h1>
+    <p>May gusto lang ako ipa abot saimo</p>
+    <div class="scroll-hint">↓ &nbsp; scroll slowly</div>
+  </div>
+</header>
+
+<main class="story" id="story">
+  <section class="chapter">
+    <div class="message reveal">
+      First of all Shy, Gusto ko lang mag sorry sa nahimo ko saimo —im really sorry po Kay gin irog ko Ikaw sadto, sa tood lang Dili ko talaga kaya na Dili ta Ikaw Pansinon kag masakitan pero —feeling ko need ko idto himuon para sa Akon self.
+    </div>
+  </section>
+  <section class="chapter">
+    <img class="photo reveal" src="https://placehold.co/900x1100/f1dce2/805c68?text=Your+Photo+1" alt="A memory together">
+   
+  </section>
+  <section class="chapter">
+    <div class="message reveal">
+      While writing this message, Dili ko talaga maintindihan an sadiri ko, Dili ko aram Kon nanon magiging reaction ko San gin Sabi mo ina saakon, pero usad lang an nauna —luha ko, naluha ako Dili dahil mahali kana although usad man idto pero —the main reason is, mahali kana tapos Dili pa kita ok, Lalo na sugad na mauruli na Dili kopa gani aram Kon mamemeet kopa Ikaw buwas kaya grabi an emotion na nararamdaman ko sugad.
+
+    </div>
+  </section>
+  <section class="chapter">
+    <img class="photo reveal" src="https://placehold.co/900x1100/ead9e0/805c68?text=Your+Photo+2" alt="Another memory">
+   
+  </section>
+  <section class="chapter">
+    <div class="message reveal">
+      Gusto kolang Gali mag sorry saimo San sobra Kay nahimo ko na Dili ka Pansinon lalo't aram ko na may BPD ka and while Dili ko Ikaw Gina pansin, Gina alala ko gihapon Ikaw kag ina na BPD mo —naga worry ako Kay basi Kun ano nanaman an mahimo mo saimo sadiri to the point na naguiguilty na ako sa Dili ko pag pansin saimo —pero the only reason man la Kay Dili ko Ikaw gin pansin is —dako dako po pano shy an sungon ko saimo and I'm really sorry po —kay Diba po on my point of view for me gusto ko pag ma tarambay kita gusto ko urupod kita tanan and habo habo ko gid San <strong> Na LELEFT OUT </strong> and you know naman po na tanan na nafefeel ko is Gina Sabi ko saimo so gin assume ko na aram mo an Gina pag daanan ko —that time na nag tarambay kita last sa bleacher ban na feel ko po pano na Bagan Dili na ako belong sa inyo groupo Kay everytime na ma tambay kita may mga sadi sadiri na kamo na partner —so ako bagan naka feel ako San something na miskan kaupod ko kamo na feel ko na mag usad ako, and also didto sa time na nag pa tipon tipon kamo San kamo lang and naaraman ko pa na pa secret la Gali idto na lakat nyo na 6 so didto again na feel kopod na Dili nanaman ako belong sa inyo and sadtong one time na nag tawag ako kan Emili and Nakita ko (kamo/sinda) na naga himo San Project kan ma'am Lotivio (3D FOOD PLATE) and didto na feel ko pod na "Friends ko ba talaga ini, wlaa manla sinda nag Sabi na mahirimo na Gali sinda sana na project wlaa manla nag hunga if "tapos NABA kami?" "Naka tuna NABA kami?" "May materials NABA kami?" Something like that ON my POV man lang po ha and amo po ina an na feel ko nasakitan ako sana dida na mga part like porket Gali naging kamo na nalimutan nyo na pod si Navel —on my point of view kasi Inan For me Ga himo talaga ako San way para wara San ma left out saakon pero pag abot Gali sa inyo <strong> si nav Gali an Na Leleft out. </strong 
+    </div>
+  </section>
+  <section class="chapter">
+    <img class="photo reveal" src="https://placehold.co/900x1100/f1dce2/805c68?text=Your+Photo+3" alt="A favorite picture">
+   
+  </section>
+  <section class="chapter">
+    <div class="message reveal">
+      And Sabi ko gani si "HEART nala gid an igwa ako" and also everytime na Ma agda si heart sakon Mag laag or mag Leisure —permi ko sya na rereject Kay an permi ko reason "Next time nala Kay Dili kita kumpleto" tas didto pod bagan nag tampo man si heart saakon na Dili na gani kita naga urupod tas kamo gihapon an Gina para isip ko. I know Dili ko tanan ma Sabi an nararamdaman ko na gusto ko isabi saimo dugay na Kay grabin damo San Gina isip Yana pero I hope Tani maka istorya ko Ikaw 1 is to one —dugay na dugay ko na talaga Ikaw miss <strong> Shy Martinez </strong> and aram mo man siguro Kun gaano ta Ikaw ka love San sobra —pero na realize ko lang gid na Dili tanan na time ada kamo saakon kaya sugad Gina train ko an Akon mind and heart na Dili tanan na Oras ada kamo para saakon kaya need ko masanay na wara kamo permi sa Akon katakin. I hope there's still time para maka istorya ko ikaw in person Shy 😭 I really misses you a lot po😭
+
+    </div>
+  </section>
+</main>
+
+<section class="final">
+  <p class="reveal">Thats all lang anay shy🥹 i hope makita ko ikaw buwas</p>
+</section>
+<footer>Nav</footer>
+
+<button class="music-pill" id="music-toggle" hidden aria-label="Pause or resume music">♫ Music on</button>
+
+<script>
+/* =========================
+   PERSONALIZE YOUR WEBSITE
+   =========================
+   YouTube: paste the video ID, or the full YouTube URL.
+   Photos: replace the three image src values above with image URLs.
+   Messages: edit the text inside each .message section.
+*/
+const CONFIG = {
+  youtube: "https://youtu.be/7_VLt8wxSoA?si=hJZOxODIv-kNWVhM",
+  autoplay: true
+};
+
+function getYouTubeId(value){
+  try {
+    const url = new URL(value);
+    if(url.hostname.includes("youtu.be")) return url.pathname.slice(1);
+    if(url.searchParams.get("v")) return url.searchParams.get("v");
+    const parts = url.pathname.split("/").filter(Boolean);
+    if(["embed","shorts","live"].includes(parts[0])) return parts[1] || "";
+  } catch(e) {}
+  return value;
+}
+
+let player, ready = false, playing = false;
+function loadYouTubeAPI(){
+  if(document.getElementById("youtube-api")) return;
+  const s=document.createElement("script");s.id="youtube-api";s.src="https://www.youtube.com/iframe_api";
+  document.head.appendChild(s);
+}
+window.onYouTubeIframeAPIReady = function(){
+  const id=getYouTubeId(CONFIG.youtube);
+  if(!id || id.includes("REPLACE_WITH")) return;
+  player=new YT.Player("yt-player",{
+    videoId:id,
+    playerVars:{autoplay:0,controls:0,loop:1,playlist:id,playsinline:1,rel:0},
+    events:{onReady:()=>{ready=true;}}
+  });
+};
+loadYouTubeAPI();
+
+const modal=document.getElementById("welcome");
+const musicButton=document.getElementById("music-toggle");
+document.getElementById("no").addEventListener("click",()=>{window.location.href="https://www.google.com";});
+document.getElementById("yes").addEventListener("click",()=>{
+  modal.remove();document.body.classList.remove("locked");musicButton.hidden=false;
+  // A click is a user gesture, which gives the browser the best chance to allow audio.
+  const start=()=>{if(ready && player){player.setVolume(65);player.playVideo();playing=true;musicButton.textContent="♫ Music on";}};
+  if(ready) start();
+  else {
+    let attempts=0;
+    const wait=setInterval(()=>{attempts++;if(ready){clearInterval(wait);start();}if(attempts>30)clearInterval(wait);},250);
+  }
+  document.querySelector(".hero-inner").classList.add("visible");
+});
+musicButton.addEventListener("click",()=>{
+  if(!ready || !player) return;
+  if(playing){player.pauseVideo();playing=false;musicButton.textContent="♫ Music off";}
+  else{player.playVideo();playing=true;musicButton.textContent="♫ Music on";}
+});
+
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}
+  });
+},{threshold:.14});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
